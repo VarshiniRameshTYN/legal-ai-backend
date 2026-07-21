@@ -1,0 +1,16 @@
+django>=5.2
+djangorestframework
+django-environ
+psycopg2-binary
+django-cors-headers
+drf-yasg
+boto3
+pdfplumber
+python-docx
+langchain>=0.3.0
+langchain-aws
+langchain-mistralai
+pgvector>=0.2.5
+google-api-python-client
+google-auth
+gunicorn

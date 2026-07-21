@@ -1,0 +1,17 @@
+# LACCIS module dependencies for legal-ai-backend.
+#
+# Install alongside root requirements:
+#   pip install -r apps/laccis/requirements.txt
+#
+# Requires Postgres extension `vector` (pgvector) on the Neon DB:
+#   CREATE EXTENSION IF NOT EXISTS vector;
+#
+pgvector>=0.2.5
+mistralai>=1.0.0
+pdfplumber>=0.11.0
+python-docx>=1.1.0
+bcrypt>=4.2.0
+langchain>=0.3.0
+langchain-mistralai>=0.2.0
+langchain-huggingface>=0.1.0
+langchain-aws>=0.2.0
